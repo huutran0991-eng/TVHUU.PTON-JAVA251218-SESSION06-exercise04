@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* ヘッダー */
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            margin-top: 8px;
+        }
+
+        nav a {
+            color: blue;
+            text-decoration: underline;
+            margin-left: 10px;
+            font-size: 18px;
+        }
+
+        /* メインレイアウト */
+        .container {
+            display: flex;
+            width: 90%;
+            margin: 20px auto;
+            background-color: white;
+        }
+
+        /* サイドバー */
+        .sidebar {
+         width: 25%;
+        padding: 15px;
+        border-right: 8px solid red;
+         /* border-top    /* 上 */
+         /*  border-bottom下 */
+         /*border-left 左 */
+        }
+
+        .sidebar h3 {
+            margin-top: 0;
+        }
+
+        .sidebar li {
+            margin-bottom: 8px;
+        }
+
+        .sidebar a {
+
+            color: blue;
+        }
+
+        /* コンテンツ */
+        .content {
+            width: 75%;
+            padding: 15px;
+        }
+
+        .post img {
+            width: 250px;
+            display: block;
+            margin: 10px 0;
+        }
+
+        .post p {
+            font-size: 14px;
+            color: rgba(0, 0, 0, 0.772);
+        }
+
+        /* フッター */
+        footer {
+            background-color: rgba(0, 0, 0, 0.565);
+            color: white;
+            text-align: center;
+            padding: 12px 0;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <html lang="vi">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>My Blog</title>
+    </head>
+
+    <body>
+
+        <!-- ヘッダー -->
+        <header>
+            <h1>My Blog</h1>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">Categories</a>
+                <a href="#">About</a>
+            </nav>
+        </header>
+
+        <!-- メイン -->
+        <div class="container">
+
+            <!-- サイドバー -->
+            <aside class="sidebar">
+                <h3>Chuyên mục</h3>
+                <ul>
+                    <li><a href="#">CSS</a></li>
+                    <li><a href="#">JavaScript</a></li>
+                    <li><a href="#">HTML</a></li>
+                </ul>
+            </aside>
+
+            <!-- コンテンツ -->
+            <main class="content">
+                <div class="post">
+                    <h3>Bài viết 1</h3>
+                    <img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fres.cloudinary.com%2Fdrquzbncy%2Fimage%2Fupload%2Fv1586605549%2Fjavascript_banner_sxve2l.jpg"
+                        alt="">
+                    <p>Đây là nội dung tóm tắt của bài viết 1.</p>
+                </div>
+
+                <hr>
+
+                <div class="post">
+                    <h3>Bài viết 2</h3>
+                    <img src="https://miro.medium.com/v2/resize:fit:4800/format:webp/1*EYqpOElzVBGrooW1l97Kdw.jpeg"
+                        alt="">
+                    <p>Đây là nội dung tóm tắt của bài viết 2.</p>
+                </div>
+            </main>
+
+        </div>
+
+        <!-- フッター -->
+        <footer>
+            Liên hệ: email@example.com
+        </footer>
+
+    </body>
+
+    </html>
+</body>
+
+</html>
